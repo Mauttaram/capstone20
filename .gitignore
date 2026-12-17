@@ -1,0 +1,6 @@
+# Raw downloads are ~580 MB (one file is over GitHub's 100 MB limit). Rebuild with src/download_faers.py
+data/faers_leukemia/
+data/download.log
+*.tmp
+.DS_Store
+.ipynb_checkpoints/
