@@ -65,12 +65,6 @@ Capstone Assignment 20.1
 - No dose, timing or lab values
 - Age missing in 41%; data covers 2004 to 2017 only
 
-## Next steps (Module 24)
-- Add decision tree, random forest and gradient boosting
-- Add drug-pair features and tune the cut-off
-- Model by leukemia type and age group
-- Repeat for the other reaction groups
-
 ## Repository layout
 - `notebooks/` analysis notebook
 - `src/` download and data-flattening scripts
